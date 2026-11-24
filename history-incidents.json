@@ -1,0 +1,289 @@
+{
+ "years": [
+  {
+   "year": 2000,
+   "items": [
+    "Dot-com crash reshapes software engineering priorities",
+    "Enterprise Java becomes dominant",
+    "Optimizing compiler research matures",
+    "Functional-language optimization expands",
+    "XML becomes the standard data interchange format",
+    "Growth of open-source development as a research ecosystem"
+   ]
+  },
+  {
+   "year": 2001,
+   "items": [
+    "Agile Manifesto published",
+    "Test-driven development gains momentum",
+    "Web services (SOAP) become mainstream",
+    "Virtual machine research accelerates"
+   ]
+  },
+  {
+   "year": 2002,
+   "items": [
+    "Grid computing expands",
+    "Model-driven software engineering grows",
+    "Program transformation research broadens",
+    "Aspect-oriented programming research peaks",
+    "Automatic software verification advances"
+   ]
+  },
+  {
+   "year": 2003,
+   "items": [
+    "x86-64 architecture introduced",
+    "Virtualization becomes commercially practical",
+    "Static analysis tools mature",
+    "Eclipse ecosystem transforms IDE development",
+    "Wi-Fi standardization accelerates mobile computing"
+   ]
+  },
+  {
+   "year": 2004,
+   "items": [
+    "Facebook demonstrates large-scale social software",
+    "MapReduce paradigm introduced",
+    "LLVM gains widespread academic adoption",
+    "Functional-logic language research expands",
+    "Compiler intermediate representation research accelerates"
+   ]
+  },
+  {
+   "year": 2005,
+   "items": [
+    "Git concept begins (distributed version control research)",
+    "Multicore processors become mainstream",
+    "Google Maps transforms web applications",
+    "AJAX revolutionizes interactive web interfaces",
+    "Service-oriented architecture adoption grows"
+   ]
+  },
+  {
+   "year": 2006,
+   "items": [
+    "Amazon Web Services popularizes cloud computing",
+    "Hadoop ecosystem emerges",
+    "Large-scale distributed storage research expands",
+    "REST architecture overtakes SOAP in many applications",
+    "GPU computing research accelerates"
+   ]
+  },
+  {
+   "year": 2007,
+   "items": [
+    "iPhone launches the smartphone era",
+    "CUDA enables general-purpose GPU programming",
+    "Mobile application ecosystems emerge",
+    "Energy-efficient computing becomes a major research topic",
+    "Browser JavaScript engines become highly optimized"
+   ]
+  },
+  {
+   "year": 2008,
+   "items": [
+    "GitHub transforms collaborative software development",
+    "Android open ecosystem expands",
+    "Chrome introduces a new browser architecture",
+    "NoSQL databases gain popularity",
+    "SSD adoption changes storage architectures"
+   ]
+  },
+  {
+   "year": 2009,
+   "items": [
+    "Go programming language announced",
+    "Real-time web applications mature",
+    "Cloud-native software design emerges",
+    "Stream processing research grows",
+    "Software-defined infrastructure concepts expand"
+   ]
+  },
+  {
+   "year": 2010,
+   "items": [
+    "Tablet computing becomes mainstream",
+    "Big Data becomes an industry focus",
+    "Apache Spark research begins",
+    "DevOps movement accelerates",
+    "Continuous delivery becomes common"
+   ]
+  },
+  {
+   "year": 2011,
+   "items": [
+    "Watson wins Jeopardy!",
+    "Siri popularizes voice assistants",
+    "OpenStack advances cloud infrastructure",
+    "ARM server research expands",
+    "Microservices architecture gains traction"
+   ]
+  },
+  {
+   "year": 2012,
+   "items": [
+    "AlexNet transforms deep learning",
+    "Deep neural networks dominate computer vision",
+    "Data science becomes a major discipline",
+    "Tensor computation research accelerates",
+    "Large-scale GPU clusters become common"
+   ]
+  },
+  {
+   "year": 2013,
+   "items": [
+    "Docker introduces containerization",
+    "Software containers reshape deployment",
+    "SDN gains enterprise adoption",
+    "Bitcoin research expands into distributed consensus",
+    "Privacy engineering becomes more prominent"
+   ]
+  },
+  {
+   "year": 2014,
+   "items": [
+    "Kubernetes project begins",
+    "Serverless concepts emerge",
+    "TensorFlow research starts inside Google",
+    "Internet of Things expands",
+    "Software supply-chain research increases"
+   ]
+  },
+  {
+   "year": 2015,
+   "items": [
+    "TensorFlow released publicly",
+    "Rust reaches 1.0",
+    "OpenAI founded",
+    "Reinforcement learning renaissance",
+    "Edge computing research grows"
+   ]
+  },
+  {
+   "year": 2016,
+   "items": [
+    "AlphaGo defeats Lee Sedol",
+    "AI planning regains momentum",
+    "TPUs introduced",
+    "Serverless computing adoption accelerates",
+    "Software reproducibility becomes a research focus"
+   ]
+  },
+  {
+   "year": 2017,
+   "items": [
+    "Transformer architecture published",
+    "Attention mechanisms reshape AI",
+    "MLOps concepts emerge",
+    "Federated learning introduced",
+    "WebAssembly gains adoption"
+   ]
+  },
+  {
+   "year": 2018,
+   "items": [
+    "BERT advances natural language processing",
+    "Differential privacy enters production systems",
+    "Explainable AI research expands",
+    "AI accelerator hardware proliferates",
+    "Automated machine learning matures"
+   ]
+  },
+  {
+   "year": 2019,
+   "items": [
+    "GPT-2 demonstrates large language models",
+    "Edge AI becomes practical",
+    "TinyML research expands",
+    "Quantum software frameworks mature",
+    "Secure enclaves become more widely studied"
+   ]
+  },
+  {
+   "year": 2020,
+   "items": [
+    "COVID-19 accelerates remote software development",
+    "Remote collaboration becomes standard",
+    "Apple Silicon transition begins",
+    "MLIR adoption accelerates",
+    "Zero-trust architecture gains momentum"
+   ]
+  },
+  {
+   "year": 2021,
+   "items": [
+    "GitHub Copilot released",
+    "Software engineering with AI assistants begins",
+    "Supply-chain security highlighted by Log4Shell and related events",
+    "Confidential computing expands",
+    "Low-code/no-code platforms mature"
+   ]
+  },
+  {
+   "year": 2022,
+   "items": [
+    "Diffusion models transform image generation",
+    "ChatGPT popularizes conversational AI",
+    "Foundation model research accelerates",
+    "Prompt engineering emerges",
+    "Retrieval-augmented generation research expands"
+   ]
+  },
+  {
+   "year": 2023,
+   "items": [
+    "GPT-4 advances multimodal AI",
+    "Open-weight LLM ecosystem expands",
+    "AI copilots enter enterprise software",
+    "Vector databases become mainstream",
+    "AI governance research expands"
+   ]
+  },
+  {
+   "year": 2024,
+   "items": [
+    "AI agents become an active research area",
+    "Long-context language models advance",
+    "Small language models gain importance",
+    "On-device AI deployment accelerates",
+    "AI coding agents mature",
+    "Retrieval-centric AI architectures evolve",
+    "Reasoning-focused language model research expands",
+    "Multimodal foundation models mature"
+   ]
+  },
+  {
+   "year": 2025,
+   "items": [
+    "Agentic software engineering workflows expand",
+    "AI-assisted scientific programming grows",
+    "Compiler optimization for AI accelerators intensifies",
+    "Automated software maintenance using LLMs expands",
+    "Enterprise AI orchestration platforms mature",
+    "Synthetic data generation becomes widespread",
+    "Robotics foundation models advance"
+   ]
+  },
+  {
+   "year": 2026,
+   "items": [
+    "AI-native IDEs become mainstream development environments",
+    "Multi-agent software systems become practical",
+    "Autonomous code review and testing matures",
+    "AI-assisted compiler optimization becomes commonplace",
+    "Enterprise adoption of hybrid AI systems grows",
+    "Retrieval-based software engineering matures",
+    "Specialized AI hardware ecosystems expand",
+    "Foundation models become standard software infrastructure",
+    "Natural-language software development workflows mature",
+    "AI-assisted systems programming research expands",
+    "Large-scale formal verification assisted by AI advances",
+    "AI-accelerated scientific computing becomes more common",
+    "AI-driven cybersecurity automation matures",
+    "Autonomous software lifecycle management emerges",
+    "The AI-native software engineering era is established"
+   ]
+  }
+ ]
+}

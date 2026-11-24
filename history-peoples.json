@@ -1,0 +1,289 @@
+{
+ "years": [
+  {
+   "year": 2000,
+   "items": [
+    "No single owner — industry-wide event (chronicled by Morgan Stanley analyst Mary Meeker) · Dot-com crash reshapes software engineering priorities",
+    "Sun Microsystems — Scott McNealy (CEO); James Gosling (creator of Java) · Enterprise Java becomes dominant",
+    "Research field — no single owner (pioneered by Frances Allen, IBM, Turing Award 2006) · Optimizing compiler research matures",
+    "Research field — Simon Peyton Jones (GHC lead, Microsoft Research) · Functional-language optimization expands",
+    "W3C — Tim Berners-Lee (director); spec editors Tim Bray, Jean Paoli, C. M. Sperberg-McQueen · XML becomes the standard data interchange format",
+    "Linus Torvalds (Linux); Brian Behlendorf (Apache Software Foundation co-founder) · Growth of open-source development as a research ecosystem"
+   ]
+  },
+  {
+   "year": 2001,
+   "items": [
+    "17 signatories — Kent Beck, Martin Fowler, Ken Schwaber, Jeff Sutherland, Alistair Cockburn · Agile Manifesto published",
+    "Kent Beck (creator of TDD and Extreme Programming) · Test-driven development gains momentum",
+    "Microsoft — Bill Gates (chairman), Steve Ballmer (CEO); Don Box (SOAP spec co-author) · Web services (SOAP) become mainstream",
+    "Research field — JVM: James Gosling (Sun); .NET CLR: Microsoft · Virtual machine research accelerates"
+   ]
+  },
+  {
+   "year": 2002,
+   "items": [
+    "Ian Foster (Argonne/U. Chicago, Globus Toolkit — “father of grid computing”) · Grid computing expands",
+    "Grady Booch, James Rumbaugh, Ivar Jacobson (the “Three Amigos” of UML); OMG · Model-driven software engineering grows",
+    "Research field — Martin Fowler (refactoring); tool builders across academia/industry · Program transformation research broadens",
+    "Gregor Kiczales (Xerox PARC, creator of AspectJ) · Aspect-oriented programming research peaks",
+    "Research field — Tony Hoare (Hoare logic, Turing Award 1980) · Automatic software verification advances"
+   ]
+  },
+  {
+   "year": 2003,
+   "items": [
+    "AMD — Hector Ruiz (CEO); AMD64 architecture team · x86-64 architecture introduced",
+    "VMware — Diane Greene (co-founder & CEO), Mendel Rosenblum (co-founder) · Virtualization becomes commercially practical",
+    "Research field — Dawson Engler (Stanford, pioneering bug-finding research); Coverity founders · Static analysis tools mature",
+    "IBM — Sam Palmisano (CEO); Eclipse Foundation — Mike Milinkovich (executive director) · Eclipse ecosystem transforms IDE development",
+    "IEEE 802.11 — Vic Hayes (“father of Wi-Fi”); Wi-Fi Alliance · Wi-Fi standardization accelerates mobile computing"
+   ]
+  },
+  {
+   "year": 2004,
+   "items": [
+    "Mark Zuckerberg (co-founder & CEO) · Facebook demonstrates large-scale social software",
+    "Jeffrey Dean & Sanjay Ghemawat (Google, MapReduce paper authors) · MapReduce paradigm introduced",
+    "Chris Lattner (creator, UIUC/Apple); Vikram Adve (UIUC) · LLVM gains widespread academic adoption",
+    "Research field — Michael Hanus (Curry language) · Functional-logic language research expands",
+    "Research field — SSA form: Ron Cytron, Jeanne Ferrante et al. · Compiler intermediate representation research accelerates"
+   ]
+  },
+  {
+   "year": 2005,
+   "items": [
+    "Linus Torvalds (creator of Git) · Git concept begins (distributed version control research)",
+    "AMD — Hector Ruiz (CEO); Intel — Paul Otellini (CEO) · Multicore processors become mainstream",
+    "Google — Larry Page & Sergey Brin (co-founders); Lars & Jens Rasmussen (Where 2 Tech founders) · Google Maps transforms web applications",
+    "Jesse James Garrett (coined “AJAX”, Adaptive Path) · AJAX revolutionizes interactive web interfaces",
+    "Industry-wide practice — championed by IBM (Sam Palmisano) and Oracle (Larry Ellison) · Service-oriented architecture adoption grows"
+   ]
+  },
+  {
+   "year": 2006,
+   "items": [
+    "Andy Jassy (founder & CEO of AWS); Jeff Bezos (Amazon CEO) · Amazon Web Services popularizes cloud computing",
+    "Doug Cutting (creator of Hadoop, Yahoo!) · Hadoop ecosystem emerges",
+    "Google — Jeffrey Dean & Sanjay Ghemawat (GFS/Bigtable papers) · Large-scale distributed storage research expands",
+    "Roy Fielding (defined REST in his 2000 dissertation) · REST architecture overtakes SOAP in many applications",
+    "NVIDIA — Jensen Huang (CEO); Ian Buck (BrookGPU, later CUDA architect) · GPU computing research accelerates"
+   ]
+  },
+  {
+   "year": 2007,
+   "items": [
+    "Steve Jobs (Apple CEO) · iPhone launches the smartphone era",
+    "NVIDIA — Jensen Huang (CEO); Ian Buck (CUDA architect) · CUDA enables general-purpose GPU programming",
+    "Apple — Steve Jobs (App Store); Google/Android — Andy Rubin · Mobile application ecosystems emerge",
+    "Research field — no single owner (industry-wide green-computing effort) · Energy-efficient computing becomes a major research topic",
+    "Google — Lars Bak (creator of V8) · Browser JavaScript engines become highly optimized"
+   ]
+  },
+  {
+   "year": 2008,
+   "items": [
+    "Tom Preston-Werner, Chris Wanstrath, PJ Hyett (co-founders) · GitHub transforms collaborative software development",
+    "Andy Rubin (Android co-founder); Google — Larry Page · Android open ecosystem expands",
+    "Google — Sundar Pichai (led Chrome); Lars Bak (V8) · Chrome introduces a new browser architecture",
+    "MongoDB (10gen) — Dwight Merriman & Eliot Horowitz; Cassandra — Avinash Lakshman & Prashant Malik (Facebook) · NoSQL databases gain popularity",
+    "Industry-wide shift — led by Samsung (Lee Kun-hee, chairman) and Intel · SSD adoption changes storage architectures"
+   ]
+  },
+  {
+   "year": 2009,
+   "items": [
+    "Robert Griesemer, Rob Pike, Ken Thompson (creators, Google) · Go programming language announced",
+    "Industry/standards effort — no single owner (IETF WebSocket work) · Real-time web applications mature",
+    "Practice field — no single owner (pioneered at Netflix, Google, Amazon) · Cloud-native software design emerges",
+    "Nathan Marz (creator of Apache Storm, BackType/Twitter) · Stream processing research grows",
+    "Nick McKeown (Stanford, OpenFlow); Martin Casado (co-founder, Nicira) · Software-defined infrastructure concepts expand"
+   ]
+  },
+  {
+   "year": 2010,
+   "items": [
+    "Steve Jobs (Apple CEO, iPad) · Tablet computing becomes mainstream",
+    "Industry-wide — no single owner (term popularized across vendors and media) · Big Data becomes an industry focus",
+    "Matei Zaharia (creator, UC Berkeley AMPLab) · Apache Spark research begins",
+    "Patrick Debois (DevOpsDays founder); John Allspaw & Paul Hammond (Flickr, “10+ Deploys Per Day”) · DevOps movement accelerates",
+    "Jez Humble & David Farley (Continuous Delivery, ThoughtWorks) · Continuous delivery becomes common"
+   ]
+  },
+  {
+   "year": 2011,
+   "items": [
+    "IBM — Sam Palmisano (CEO); David Ferrucci (Watson project lead) · Watson wins Jeopardy!",
+    "Apple — Tim Cook (CEO); Dag Kittlaus (Siri co-founder) · Siri popularizes voice assistants",
+    "Rackspace (Lew Moorman) & NASA (joint founders) · OpenStack advances cloud infrastructure",
+    "ARM — Warren East (CEO); research field across vendors · ARM server research expands",
+    "Netflix — Adrian Cockcroft; Amazon — Jeff Bezos (“two-pizza teams”) · Microservices architecture gains traction"
+   ]
+  },
+  {
+   "year": 2012,
+   "items": [
+    "Alex Krizhevsky, Ilya Sutskever, Geoffrey Hinton (U. of Toronto) · AlexNet transforms deep learning",
+    "Yann LeCun, Yoshua Bengio, Geoffrey Hinton (deep-learning pioneers) · Deep neural networks dominate computer vision",
+    "DJ Patil & Jeff Hammerbacher (“Data Scientist: The Sexiest Job,” HBR 2012) · Data science becomes a major discipline",
+    "Research field — Theano team, Yoshua Bengio's MILA lab · Tensor computation research accelerates",
+    "NVIDIA — Jensen Huang (CEO) · Large-scale GPU clusters become common"
+   ]
+  },
+  {
+   "year": 2013,
+   "items": [
+    "Solomon Hykes (founder & CEO, dotCloud/Docker) · Docker introduces containerization",
+    "Solomon Hykes (Docker); Google (Borg/Omega lineage) · Software containers reshape deployment",
+    "Martin Casado (Nicira/VMware); Guido Appenzeller (Big Switch) · SDN gains enterprise adoption",
+    "Satoshi Nakamoto (pseudonymous creator of Bitcoin) · Bitcoin research expands into distributed consensus",
+    "Research field — Cynthia Dwork (differential privacy co-inventor) · Privacy engineering becomes more prominent"
+   ]
+  },
+  {
+   "year": 2014,
+   "items": [
+    "Craig McLuckie, Joe Beda, Brendan Burns (creators, Google) · Kubernetes project begins",
+    "AWS — Andy Jassy (CEO); Tim Wagner (Lambda GM) · Serverless concepts emerge",
+    "Google Brain — Jeff Dean; Rajat Monga (TensorFlow engineering lead) · TensorFlow research starts inside Google",
+    "Industry-wide — term coined by Kevin Ashton (1999) · Internet of Things expands",
+    "Research field — no single owner · Software supply-chain research increases"
+   ]
+  },
+  {
+   "year": 2015,
+   "items": [
+    "Google — Jeff Dean; Rajat Monga (engineering lead) · TensorFlow released publicly",
+    "Graydon Hoare (creator); Mozilla Research · Rust reaches 1.0",
+    "Sam Altman, Elon Musk, Ilya Sutskever, Greg Brockman (co-founders) · OpenAI founded",
+    "DeepMind — Demis Hassabis (CEO); Volodymyr Mnih et al. (DQN) · Reinforcement learning renaissance",
+    "Research field — no single owner · Edge computing research grows"
+   ]
+  },
+  {
+   "year": 2016,
+   "items": [
+    "DeepMind — Demis Hassabis (CEO); David Silver (AlphaGo lead) · AlphaGo defeats Lee Sedol",
+    "Research field — no single owner · AI planning regains momentum",
+    "Google — Jeff Dean; Norm Jouppi (TPU architect) · TPUs introduced",
+    "AWS — Andy Jassy (CEO) · Serverless computing adoption accelerates",
+    "Research field — ACM artifact-evaluation community · Software reproducibility becomes a research focus"
+   ]
+  },
+  {
+   "year": 2017,
+   "items": [
+    "Ashish Vaswani et al. (“Attention Is All You Need,” Google) · Transformer architecture published",
+    "Research field — Vaswani et al. (Transformer authors) · Attention mechanisms reshape AI",
+    "Practice field — no single owner · MLOps concepts emerge",
+    "H. Brendan McMahan et al. (Google, 2017 paper) · Federated learning introduced",
+    "Luke Wagner (Mozilla); W3C WebAssembly Community Group · WebAssembly gains adoption"
+   ]
+  },
+  {
+   "year": 2018,
+   "items": [
+    "Jacob Devlin et al. (Google) · BERT advances natural language processing",
+    "Cynthia Dwork (theory); John Abowd (U.S. Census Bureau) · Differential privacy enters production systems",
+    "Scott Lundberg (SHAP); Marco Ribeiro (LIME) · Explainable AI research expands",
+    "NVIDIA — Jensen Huang; Cerebras — Andrew Feldman (CEO) · AI accelerator hardware proliferates",
+    "Research field — Quoc Le (Google, AutoML research) · Automated machine learning matures"
+   ]
+  },
+  {
+   "year": 2019,
+   "items": [
+    "OpenAI — Sam Altman (CEO); Alec Radford et al. (GPT-2 authors) · GPT-2 demonstrates large language models",
+    "Industry-wide — no single owner (Google, Apple, Qualcomm) · Edge AI becomes practical",
+    "Pete Warden (Google, TensorFlow Lite Micro); Vijay Janapa Reddi (Harvard, TinyML) · TinyML research expands",
+    "IBM — Jay Gambetta (Qiskit); Google (Cirq team) · Quantum software frameworks mature",
+    "Industry effort — Intel (SGX), AMD (SEV), Arm (TrustZone) · Secure enclaves become more widely studied"
+   ]
+  },
+  {
+   "year": 2020,
+   "items": [
+    "Event — no single owner (Zoom: Eric Yuan, key beneficiary) · COVID-19 accelerates remote software development",
+    "Zoom — Eric Yuan (CEO); Slack — Stewart Butterfield; Microsoft Teams — Satya Nadella · Remote collaboration becomes standard",
+    "Apple — Tim Cook (CEO); Johny Srouji (hardware chief) · Apple Silicon transition begins",
+    "Chris Lattner (started MLIR, Google); TensorFlow team · MLIR adoption accelerates",
+    "John Kindervag (coined “zero trust,” Forrester, 2010) · Zero-trust architecture gains momentum"
+   ]
+  },
+  {
+   "year": 2021,
+   "items": [
+    "GitHub — Nat Friedman (CEO); OpenAI — Sam Altman (Codex) · GitHub Copilot released",
+    "Industry-wide practice — no single owner · Software engineering with AI assistants begins",
+    "Reported by Chen Zhaojun (Alibaba Cloud); Apache Logging Services · Supply-chain security highlighted by Log4Shell and related events",
+    "Industry effort — Confidential Computing Consortium (Linux Foundation) · Confidential computing expands",
+    "OutSystems — Paulo Rosado (CEO); Mendix — Derek Roos (CEO) · Low-code/no-code platforms mature"
+   ]
+  },
+  {
+   "year": 2022,
+   "items": [
+    "OpenAI — Aditya Ramesh et al. (DALL-E 2); Stability AI — Emad Mostaque (CEO); Midjourney — David Holz (CEO) · Diffusion models transform image generation",
+    "OpenAI — Sam Altman (CEO); Ilya Sutskever (chief scientist) · ChatGPT popularizes conversational AI",
+    "Stanford HAI — Percy Liang et al. (coined “foundation models,” 2021) · Foundation model research accelerates",
+    "Practice field — no single owner · Prompt engineering emerges",
+    "Patrick Lewis et al. (FAIR, RAG paper 2020) · Retrieval-augmented generation research expands"
+   ]
+  },
+  {
+   "year": 2023,
+   "items": [
+    "OpenAI — Sam Altman (CEO); GPT-4 technical team · GPT-4 advances multimodal AI",
+    "Meta — Mark Zuckerberg (CEO); Llama team (FAIR) · Open-weight LLM ecosystem expands",
+    "Microsoft — Satya Nadella (CEO, Copilot in M365) · AI copilots enter enterprise software",
+    "Pinecone — Edo Liberty (CEO); Weaviate — Bob van Luijt (CEO); Zilliz/Milvus — Charles Xie (CEO) · Vector databases become mainstream",
+    "Research/policy field — no single owner (Anthropic: Dario Amodei, prominent voice) · AI governance research expands"
+   ]
+  },
+  {
+   "year": 2024,
+   "items": [
+    "Research field — OpenAI (Sam Altman), Anthropic (Dario Amodei, CEO) · AI agents become an active research area",
+    "Google DeepMind — Demis Hassabis; Anthropic — Dario Amodei · Long-context language models advance",
+    "Industry-wide — Microsoft (Phi), Google (Gemma) · Small language models gain importance",
+    "Apple — Tim Cook / Johny Srouji; Qualcomm — Cristiano Amon (CEO) · On-device AI deployment accelerates",
+    "Field — Cognition (Devin): Scott Wu (CEO); GitHub (Copilot Workspace) · AI coding agents mature",
+    "Research field — no single owner · Retrieval-centric AI architectures evolve",
+    "OpenAI (o1); DeepSeek — Liang Wenfeng (founder) · Reasoning-focused language model research expands",
+    "Industry-wide — OpenAI, Google DeepMind, Meta · Multimodal foundation models mature"
+   ]
+  },
+  {
+   "year": 2025,
+   "items": [
+    "Industry-wide practice — no single owner · Agentic software engineering workflows expand",
+    "Research field — no single owner · AI-assisted scientific programming grows",
+    "Research field — Philippe Tillet (creator of Triton, OpenAI) · Compiler optimization for AI accelerators intensifies",
+    "Industry-wide tooling — no single owner · Automated software maintenance using LLMs expands",
+    "LangChain — Harrison Chase (CEO); industry-wide · Enterprise AI orchestration platforms mature",
+    "Industry-wide — Scale AI: Alexandr Wang (CEO) · Synthetic data generation becomes widespread",
+    "Field — Physical Intelligence (co-founded by Sergey Levine); Google DeepMind Robotics · Robotics foundation models advance"
+   ]
+  },
+  {
+   "year": 2026,
+   "items": [
+    "Cursor (Anysphere) — Michael Truell (CEO); Windsurf — Varun Mohan (CEO) · AI-native IDEs become mainstream development environments",
+    "Research/industry field — OpenAI, Anthropic, Google DeepMind · Multi-agent software systems become practical",
+    "Industry-wide tooling — no single owner · Autonomous code review and testing matures",
+    "Research field — no single owner · AI-assisted compiler optimization becomes commonplace",
+    "Industry-wide — Apple, Microsoft, Google · Enterprise adoption of hybrid AI systems grows",
+    "Practice field — no single owner · Retrieval-based software engineering matures",
+    "NVIDIA — Jensen Huang; AMD — Lisa Su; Cerebras — Andrew Feldman; Groq — Jonathan Ross · Specialized AI hardware ecosystems expand",
+    "Industry-wide — cloud providers (AWS, Azure, Google Cloud) · Foundation models become standard software infrastructure",
+    "Practice field — no single owner · Natural-language software development workflows mature",
+    "Research field — no single owner · AI-assisted systems programming research expands",
+    "Research field — e.g., DeepMind's AlphaProof team · Large-scale formal verification assisted by AI advances",
+    "NVIDIA — Jensen Huang (physics-AI push); national labs · AI-accelerated scientific computing becomes more common",
+    "CrowdStrike — George Kurtz (CEO); industry-wide · AI-driven cybersecurity automation matures",
+    "Industry-wide — no single owner · Autonomous software lifecycle management emerges",
+    "Industry-wide era — no single owner · The AI-native software engineering era is established"
+   ]
+  }
+ ]
+}
