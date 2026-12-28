@@ -39,7 +39,7 @@ const s=add(el('div',undefined,'study-line'));s.append(el('small','Question '+(n
 const bar=add(el('div',undefined,'study-progress'));qs.forEach((_,i)=>{const b=btn('',()=>{n=i;persist();render()},(answers[i]!==null?'answered ':'')+(i===n?'active':''));b.setAttribute('aria-label','Question '+(i+1));bar.append(b)});
 add(el('p',prompts[page],'study-note'));add(el('h2',DATA[q[0]][0],'study-topic'));
 q[1].forEach((_,i)=>{const b=btn('',()=>{answers[n]=i;persist();render()},'study-choice'+(answers[n]===i?' selected':''));b.setAttribute('aria-pressed',String(answers[n]===i));b.append(el('b',String.fromCharCode(65+i)+'.'),el('span',option(q,i)));add(b)});
-if(answers[n]!==null){add(el('p',(answers[n]===q[2]?'Correct.':'Incorrect. Correct answer: '+option(q,q[2]))+(page===0?'':' Year: '+DATA[q[0]][1]),answers[n]===q[2]?'study-right':'study-wrong'))}
+if(answers[n]!==null){add(el('p',answers[n]===q[2]?'Correct.':'Incorrect. Correct answer: '+option(q,q[2]),answers[n]===q[2]?'study-right':'study-wrong'));const d=DATA[q[0]];const F=[['Year',d[1]],['Definition',d[2]],['Key Personnel',d[3]]];F.forEach((f,i)=>{if(i!==page)add(el('p',f[0]+': '+f[1],'study-note'))})}
 const a=add(el('div',undefined,'study-line study-actions'));a.append(btn('Previous',()=>{n--;persist();render()},'study-btn',n===0));a.append(n<6?btn('Next',()=>{n++;persist();render()},'study-btn primary'):btn('Submit exam',submit,'study-btn primary',answers.some(a=>a===null)));
 }render();
 </script></body></html>
