@@ -139,3 +139,8 @@ button.choice.wrong { background: #fee2e2; border-color: #dc2626; }
 .cl-done { text-decoration: line-through; color: #64748b; }
 .cl-empty { color: #64748b; }
 .cl-add { display: flex; gap: 0.5em; margin-top: 0.6em; }
+
+
+/* History study exam menus: vertical lists */
+main .study-nav { flex-direction: column; flex-wrap: nowrap; }
+main .study-grid { grid-template-columns: minmax(0, 1fr); }
